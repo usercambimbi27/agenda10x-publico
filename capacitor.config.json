@@ -1,0 +1,6 @@
+{
+  "appId": "com.kwanzatech.agenda10x",
+  "appName": "AGENDA 10X",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
